@@ -4,14 +4,10 @@ import cookieParser from "cookie-parser"
 
 const app = express()
 
-const allowedOrigins = [
-    "https://videotube-project-mocha.vercel.app",
-    "https://videotube-project-cryswvqgx.vercel.app",
-    "http://localhost:5173"
-];
+
 
 app.use(cors({
-    origin: allowedOrigins,
+    origin: process.env.CORS_ORIGIN,
     credentials: true
 }))
 
